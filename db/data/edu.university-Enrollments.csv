@@ -1,0 +1,4 @@
+student_ID,course_code,enrollmentDate,status,grade,gradePoints,attendancePercent
+<UUID1>,CS101,2026-01-01,Enrolled,,0,85
+<UUID2>,CS102,2026-01-02,Completed,A,9.5,90
+

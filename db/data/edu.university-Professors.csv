@@ -1,0 +1,7 @@
+firstName,lastName,email,phone,department_code,designation,joinDate,salary,officeRoom
+Raj,Sharma,raj.sharma@uni.com,9991111001,CSE,Full,2015-06-01,90000,A101
+Amit,Rao,amit.rao@uni.com,9991111002,ECE,Associate,2017-07-10,80000,B201
+Kiran,Patel,kiran.patel@uni.com,9991111003,ME,Assistant,2019-08-15,70000,C301
+Neha,Mehta,neha.mehta@uni.com,9991111004,CSE,Associate,2016-05-20,85000,A102
+Sunita,Reddy,sunita.reddy@uni.com,9991111005,ECE,Full,2014-09-25,95000,B202
+

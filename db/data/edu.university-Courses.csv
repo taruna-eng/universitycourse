@@ -1,0 +1,6 @@
+code,title,credits,maxStudents,currentEnrolled,semester,department_code,roomNumber,isActive
+CS101,Data Structures,4,60,30,3,CSE,101,true
+CS102,Algorithms,4,50,20,4,CSE,102,true
+EC101,Circuits,3,40,25,2,ECE,201,true
+ME101,Thermodynamics,3,35,18,3,ME,301,true
+``

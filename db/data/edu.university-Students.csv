@@ -1,0 +1,5 @@
+rollNumber,firstName,lastName,email,phone,dateOfBirth,admissionYear,currentSemester,cgpa,department_code,isActive
+S001,John,Doe,john@mail.com,9991110001,2002-05-10,2022,4,8.5,CSE,true
+S002,Alice,Smith,alice@mail.com,9991110002,2003-06-12,2022,4,9.1,CSE,true
+S003,Bob,Brown,bob@mail.com,9991110003,2001-07-20,2021,6,7.8,ECE,true
+
